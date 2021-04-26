@@ -13,7 +13,7 @@ Until we get there, here is my best shot at unraveling the hard to parse code to
 
 # Understanding what we want to do at a high level
 
-At a high level, we want to use the row pins to send a high voltage (write), then read the column pins to detect which pins have a high voltage, or in other words, which switches were depressed.
+At a high level, we want to use the row pins to send a signal by changing the voltage on one row pin (write), then read the column pins to detect which pins register the new voltage, or in other words, which switches were depressed, connecting this row to those columns.
 On the Ferris, the row pins are GPB0, GPB1, GPB2 and GPB3. The col pins are GPA0, GPA1, GPA2, GPA3 and GPA4.
 
 ## Configuring the address pins
